@@ -54,7 +54,8 @@ PRIVACY_PAGES["en"] = {
             P(f"Contact: {MAILTO}"),
         ),
         S(
-            "Information we collect",
+            "Data the app stores on your device",
+            P("Cairn Studio does not collect your data: nothing you enter in Larderia is sent to us. The app keeps the following on your device. A few optional features send specific information to other services, as noted below."),
             UL([
                 "<strong>Inventory data</strong> — items, quantities, storage locations, consumption and waste logs, prices, categories, allergens, nutrition preferences, and item photos you add. This stays on your device unless you export a backup file or turn on iCloud backup.",
                 "<strong>Household data</strong> — household name, address (if you provide it), and the people you add to your household on this device.",
@@ -66,7 +67,7 @@ PRIVACY_PAGES["en"] = {
             ]),
         ),
         S(
-            "How we use information",
+            "How the app uses your data",
             P("Your data is used on your device to provide inventory tracking, reports, reminders, and optional health export. We do not receive it and we do not sell personal information."),
         ),
         S(
@@ -166,7 +167,8 @@ PRIVACY_PAGES["de"] = {
             P(f"Kontakt: {MAILTO}"),
         ),
         S(
-            "Welche Daten wir erfassen",
+            "Daten, die die App auf deinem Gerät speichert",
+            P("Cairn Studio erfasst deine Daten nicht: Nichts, was du in Larderia eingibst, wird an uns gesendet. Die App speichert Folgendes auf deinem Gerät. Einige optionale Funktionen senden bestimmte Angaben an andere Dienste, wie unten beschrieben."),
             UL([
                 "<strong>Vorratsdaten</strong> – Artikel, Mengen, Lagerorte, Verbrauchs- und Abfallprotokolle, Preise, Kategorien, Allergene, Ernährungsvorlieben und Fotos, die du hinzufügst. Sie bleiben auf deinem Gerät, sofern du keine Sicherungsdatei exportierst oder das iCloud-Backup einschaltest.",
                 "<strong>Haushaltsdaten</strong> – Name des Haushalts, Adresse (falls angegeben) und die Personen, die du auf diesem Gerät zu deinem Haushalt hinzufügst.",
@@ -178,7 +180,7 @@ PRIVACY_PAGES["de"] = {
             ]),
         ),
         S(
-            "Wie wir Daten verwenden",
+            "Wie die App deine Daten verwendet",
             P("Deine Daten werden auf deinem Gerät für die Vorratsverwaltung, Berichte, Erinnerungen und den optionalen Gesundheitsexport verwendet. Wir erhalten sie nicht und verkaufen keine personenbezogenen Daten."),
         ),
         S(
@@ -278,7 +280,8 @@ PRIVACY_PAGES["es"] = {
             P(f"Contacto: {MAILTO}"),
         ),
         S(
-            "Información que recopilamos",
+            "Datos que la app guarda en tu dispositivo",
+            P("Cairn Studio no recopila tus datos: nada de lo que introduces en Larderia se nos envía. La app guarda lo siguiente en tu dispositivo. Algunas funciones opcionales envían información concreta a otros servicios, como se indica más abajo."),
             UL([
                 "<strong>Datos del inventario</strong>: artículos, cantidades, ubicaciones, registros de consumo y desperdicio, precios, categorías, alérgenos, preferencias de nutrición y las fotos que añadas. Se quedan en tu dispositivo salvo que exportes una copia de seguridad o actives la copia de seguridad en iCloud.",
                 "<strong>Datos del hogar</strong>: nombre del hogar, dirección (si la indicas) y las personas que añades a tu hogar en este dispositivo.",
@@ -290,7 +293,7 @@ PRIVACY_PAGES["es"] = {
             ]),
         ),
         S(
-            "Cómo usamos la información",
+            "Cómo usa la app tus datos",
             P("Tus datos se usan en tu dispositivo para el control del inventario, los informes, los recordatorios y la exportación opcional de salud. No los recibimos y no vendemos información personal."),
         ),
         S(
@@ -390,7 +393,8 @@ PRIVACY_PAGES["fr"] = {
             P(f"Contact : {MAILTO}"),
         ),
         S(
-            "Informations collectées",
+            "Données que l’app stocke sur votre appareil",
+            P("Cairn Studio ne collecte pas vos données : rien de ce que vous saisissez dans Larderia ne nous est envoyé. L’app conserve les éléments suivants sur votre appareil. Quelques fonctions facultatives envoient des informations précises à d’autres services, comme indiqué ci-dessous."),
             UL([
                 "<strong>Données d’inventaire</strong> : articles, quantités, emplacements, journaux de consommation et de gaspillage, prix, catégories, allergènes, préférences nutritionnelles et photos que vous ajoutez. Elles restent sur votre appareil, sauf si vous exportez une sauvegarde ou activez la sauvegarde iCloud.",
                 "<strong>Données du foyer</strong> : nom du foyer, adresse (si vous l’indiquez) et les personnes que vous ajoutez à votre foyer sur cet appareil.",
@@ -402,7 +406,7 @@ PRIVACY_PAGES["fr"] = {
             ]),
         ),
         S(
-            "Utilisation des informations",
+            "Utilisation de vos données par l’app",
             P("Vos données sont utilisées sur votre appareil pour le suivi de l’inventaire, les rapports, les rappels et l’export santé facultatif. Nous ne les recevons pas et ne vendons aucune information personnelle."),
         ),
         S(
@@ -502,7 +506,8 @@ PRIVACY_PAGES["ja"] = {
             P(f"お問い合わせ：{MAILTO}"),
         ),
         S(
-            "収集する情報",
+            "アプリが端末に保存するデータ",
+            P("Cairn Studio はあなたのデータを収集しません。Larderia に入力した内容が当社に送信されることはありません。アプリは以下を端末に保存します。一部の任意機能は、下記のとおり特定の情報を他のサービスに送信します。"),
             UL([
                 "<strong>在庫データ</strong>：品目、数量、保管場所、消費・廃棄の記録、価格、カテゴリ、アレルゲン、栄養の好み、追加した写真。バックアップファイルを書き出すか iCloud バックアップをオンにしない限り、端末の外には出ません。",
                 "<strong>世帯データ</strong>：世帯名、住所（入力した場合）、この端末で世帯に追加したメンバー。",
@@ -514,7 +519,7 @@ PRIVACY_PAGES["ja"] = {
             ]),
         ),
         S(
-            "情報の利用方法",
+            "アプリによるデータの利用",
             P("データは端末上で、在庫管理、レポート、リマインダー、任意のヘルスケア書き出しのために使われます。当社がデータを受け取ることはなく、個人情報を販売することもありません。"),
         ),
         S(
@@ -614,7 +619,8 @@ PRIVACY_PAGES["ko"] = {
             P(f"문의: {MAILTO}"),
         ),
         S(
-            "수집하는 정보",
+            "앱이 기기에 저장하는 데이터",
+            P("Cairn Studio는 사용자의 데이터를 수집하지 않습니다. Larderia에 입력한 내용은 당사로 전송되지 않습니다. 앱은 다음 항목을 기기에 저장합니다. 일부 선택 기능은 아래에 설명한 대로 특정 정보를 다른 서비스로 보냅니다."),
             UL([
                 "<strong>재고 데이터</strong>: 품목, 수량, 보관 위치, 소비 및 폐기 기록, 가격, 카테고리, 알레르기 유발 성분, 영양 선호, 추가한 사진. 백업 파일을 내보내거나 iCloud 백업을 켜지 않는 한 기기 밖으로 나가지 않습니다.",
                 "<strong>가구 데이터</strong>: 가구 이름, 주소(입력한 경우), 이 기기에서 가구에 추가한 사람.",
@@ -626,7 +632,7 @@ PRIVACY_PAGES["ko"] = {
             ]),
         ),
         S(
-            "정보의 이용",
+            "앱의 데이터 이용",
             P("데이터는 기기에서 재고 관리, 보고서, 알림, 선택적 건강 데이터 내보내기에 사용됩니다. 당사는 데이터를 받지 않으며 개인정보를 판매하지 않습니다."),
         ),
         S(
@@ -726,7 +732,8 @@ PRIVACY_PAGES["pt"] = {
             P(f"Contacto: {MAILTO}"),
         ),
         S(
-            "Informações que recolhemos",
+            "Dados que a app guarda no seu dispositivo",
+            P("A Cairn Studio não recolhe os seus dados: nada do que introduz no Larderia nos é enviado. A app guarda o seguinte no seu dispositivo. Algumas funcionalidades opcionais enviam informações específicas para outros serviços, como se indica abaixo."),
             UL([
                 "<strong>Dados do inventário</strong>: artigos, quantidades, locais de armazenamento, registos de consumo e desperdício, preços, categorias, alergénios, preferências de nutrição e as fotografias que adicionar. Ficam no seu dispositivo, a menos que exporte uma cópia de segurança ou ative a cópia de segurança no iCloud.",
                 "<strong>Dados da casa</strong>: nome da casa, morada (se a indicar) e as pessoas que adiciona à sua casa neste dispositivo.",
@@ -738,7 +745,7 @@ PRIVACY_PAGES["pt"] = {
             ]),
         ),
         S(
-            "Como usamos as informações",
+            "Como a app usa os seus dados",
             P("Os seus dados são usados no dispositivo para o controlo do inventário, relatórios, lembretes e a exportação opcional de saúde. Não os recebemos e não vendemos informações pessoais."),
         ),
         S(
@@ -838,7 +845,8 @@ PRIVACY_PAGES["zh"] = {
             P(f"联系方式：{MAILTO}"),
         ),
         S(
-            "我们收集的信息",
+            "应用保存在你设备上的数据",
+            P("Cairn Studio 不收集你的数据：你在 Larderia 中输入的任何内容都不会发送给我们。应用会把以下内容保存在你的设备上。少数可选功能会把特定信息发送给其他服务，具体见下文。"),
             UL([
                 "<strong>库存数据</strong>：物品、数量、存放位置、食用与浪费记录、价格、类别、过敏原、营养偏好，以及你添加的照片。除非你导出备份文件或开启 iCloud 备份，这些数据不会离开你的设备。",
                 "<strong>家庭数据</strong>：家庭名称、地址（如你填写）以及你在此设备上添加到家庭的成员。",
@@ -850,7 +858,7 @@ PRIVACY_PAGES["zh"] = {
             ]),
         ),
         S(
-            "我们如何使用信息",
+            "应用如何使用你的数据",
             P("你的数据在设备上用于库存管理、报告、提醒和可选的健康数据导出。我们不会收到这些数据，也不会出售个人信息。"),
         ),
         S(
@@ -950,7 +958,8 @@ PRIVACY_PAGES["zh-Hant"] = {
             P(f"聯絡方式：{MAILTO}"),
         ),
         S(
-            "我們收集的資訊",
+            "應用程式儲存在你裝置上的資料",
+            P("Cairn Studio 不收集你的資料：你在 Larderia 中輸入的任何內容都不會傳送給我們。應用程式會將以下內容儲存在你的裝置上。少數選用功能會將特定資訊傳送給其他服務，詳見下文。"),
             UL([
                 "<strong>庫存資料</strong>：品項、數量、存放位置、食用與浪費紀錄、價格、類別、過敏原、營養偏好，以及你加入的照片。除非你匯出備份檔案或開啟 iCloud 備份，這些資料不會離開你的裝置。",
                 "<strong>家庭資料</strong>：家庭名稱、地址（如你填寫）以及你在此裝置上加入家庭的成員。",
@@ -962,7 +971,7 @@ PRIVACY_PAGES["zh-Hant"] = {
             ]),
         ),
         S(
-            "我們如何使用資訊",
+            "應用程式如何使用你的資料",
             P("你的資料在裝置上用於庫存管理、報告、提醒和選用的健康資料匯出。我們不會收到這些資料，也不會出售個人資訊。"),
         ),
         S(
