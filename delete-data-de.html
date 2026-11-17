@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Deine Larderia-Daten löschen</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f9f6f1;
+      --text: #221e1a;
+      --muted: #5c554d;
+      --accent: #3d6b4f;
+      --card: #ffffff;
+      --border: #e8e2d9;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #221e1a;
+        --text: #f9f6f1;
+        --muted: #b8afa3;
+        --accent: #7fb896;
+        --card: #2c2722;
+        --border: #3d3832;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      background: var(--bg);
+      color: var(--text);
+    }
+    main {
+      max-width: 42rem;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 3rem;
+    }
+    h1 {
+      font-size: 1.75rem;
+      margin: 0 0 0.25rem;
+      letter-spacing: -0.02em;
+    }
+    .updated {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 1.25rem;
+    }
+    .lang-switch {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem 0.65rem;
+      margin-bottom: 1.75rem;
+      font-size: 0.85rem;
+    }
+    .lang-switch a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+    .lang-switch a:hover { color: var(--accent); text-decoration: underline; }
+    .lang-switch a[aria-current="page"] {
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem 1.35rem;
+      margin-bottom: 1rem;
+    }
+    h2 {
+      font-size: 1.05rem;
+      margin: 0 0 0.65rem;
+      color: var(--accent);
+    }
+    p, ul, ol { margin: 0 0 0.75rem; }
+    ul, ol { padding-left: 1.25rem; }
+    li { margin-bottom: 0.35rem; }
+    a { color: var(--accent); }
+    p:last-child, ul:last-child, ol:last-child { margin-bottom: 0; }
+
+    .cta {
+      display: inline-block;
+      margin-top: 0.25rem;
+      padding: 0.55rem 1rem;
+      border-radius: 8px;
+      background: var(--accent);
+      color: var(--bg);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Deine Larderia-Daten löschen</h1>
+    <p class="updated">Zuletzt aktualisiert: 17. November 2026</p>
+    <nav class="lang-switch" aria-label="Languages">
+      <a href="delete-data.html" hreflang="en">English</a>
+      <a href="delete-data-de.html" hreflang="de" aria-current="page">Deutsch</a>
+      <a href="delete-data-es.html" hreflang="es">Español</a>
+      <a href="delete-data-fr.html" hreflang="fr">Français</a>
+      <a href="delete-data-ja.html" hreflang="ja">日本語</a>
+      <a href="delete-data-ko.html" hreflang="ko">한국어</a>
+      <a href="delete-data-pt.html" hreflang="pt">Português</a>
+      <a href="delete-data-zh.html" hreflang="zh">简体中文</a>
+      <a href="delete-data-zh-Hant.html" hreflang="zh-Hant">繁體中文</a>
+    </nav>
+
+    <section>
+      <h2>Es gibt kein Konto zu löschen</h2>
+      <p>Larderia hat keine Konten, und Cairn Studio besitzt keine Kopie deines Vorrats. Alles liegt auf deinem Gerät, dazu jede Sicherung, die du selbst angelegt hast. Du löschst es selbst, wie unten beschrieben.</p>
+    </section>
+    <section>
+      <h2>Auf deinem Gerät</h2>
+      <ol><li>Wenn du eine Kopie behalten möchtest, exportiere zuerst eine Sicherung: <strong>Einstellungen</strong> → <strong>Sichern &amp; wiederherstellen</strong>.</li><li>Deinstalliere Larderia oder lösche den App-Speicher in den Einstellungen deines Telefons (Android).</li></ol>
+      <p>Damit werden Vorrat, Haushalt, Mahlzeitenprotokoll, Fotos und Einstellungen vom Gerät entfernt.</p>
+    </section>
+    <section>
+      <h2>iCloud-Backup (iPhone)</h2>
+      <p>Wenn du das iCloud-Backup eingeschaltet hast, bleibt nach der Deinstallation eine Kopie in deiner iCloud. So löschst du sie:</p>
+      <ol><li>Schalte in Larderia unter Einstellungen das <strong>iCloud-Backup</strong> aus (falls die App noch installiert ist).</li><li>Öffne auf dem iPhone die App <strong>Einstellungen</strong> → dein Name → <strong>iCloud</strong> → <strong>Accountspeicher verwalten</strong>.</li><li>Wähle <strong>Larderia</strong> und tippe auf <strong>Daten aus iCloud löschen</strong>.</li></ol>
+    </section>
+    <section>
+      <h2>Apple Health und Health Connect</h2>
+      <p>Wenn du den Gesundheitsexport eingeschaltet hast, wurden Nährwerte deiner Mahlzeiten in Apple Health oder Health Connect geschrieben. Die Deinstallation von Larderia entfernt sie nicht. Lösche sie in der Health-App (Apple Health) oder in Health Connect.</p>
+    </section>
+    <section>
+      <h2>Sicherungsdateien</h2>
+      <p>Exportierte Sicherungsdateien gehören dir. Lösche sie dort, wo du sie gespeichert oder geteilt hast.</p>
+    </section>
+    <section>
+      <h2>Brauchst du Hilfe?</h2>
+      <p>Schreib uns, und wir helfen dir. Wir haben deine Daten nicht, also gibt es bei uns nichts zu löschen – es sei denn, du hast uns eine Sicherungsdatei geschickt; diese löschen wir auf Anfrage.</p>
+      <p><a class="cta" href="mailto:support@cairn-studio.com?subject=Larderia%20Datenl%C3%B6schung">E-Mail an support@cairn-studio.com</a></p>
+      <p>In unserer <a href="privacy-de.html">Datenschutzerklärung</a> steht, wie Larderia mit Daten umgeht.</p>
+    </section>
+  </main>
+</body>
+</html>

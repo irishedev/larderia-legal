@@ -1,11 +1,15 @@
 #!/usr/bin/env python3
-"""Generate localized privacy and account-deletion HTML pages."""
+"""Generate the localized privacy and data-deletion pages from legal_content.py.
+
+Also writes delete-account*.html redirects: store consoles and older app
+versions link to those URLs from when Larderia had cloud accounts.
+"""
 
 from __future__ import annotations
 
 from pathlib import Path
 
-from legal_content import DELETE_ACCOUNT_PAGES, PRIVACY_PAGES
+from legal_content import DELETE_DATA_PAGES, PRIVACY_PAGES
 
 ROOT = Path(__file__).resolve().parent
 
@@ -100,7 +104,7 @@ PRIVACY_STYLES = """
     p:last-child, ul:last-child, ol:last-child { margin-bottom: 0; }
 """
 
-DELETE_ACCOUNT_EXTRA_STYLES = """
+DELETE_DATA_EXTRA_STYLES = """
     .cta {
       display: inline-block;
       margin-top: 0.25rem;
@@ -119,7 +123,28 @@ def _privacy_filename(suffix: str) -> str:
 
 
 def _delete_filename(suffix: str) -> str:
+    return f"delete-data{suffix}.html"
+
+
+def _legacy_delete_filename(suffix: str) -> str:
     return f"delete-account{suffix}.html"
+
+
+def _redirect_page(target: str, lang: str, title: str) -> str:
+    return f"""<!DOCTYPE html>
+<html lang="{lang}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{title}</title>
+  <link rel="canonical" href="{target}">
+  <meta http-equiv="refresh" content="0; url={target}">
+</head>
+<body>
+  <p><a href="{target}">{title}</a></p>
+</body>
+</html>
+"""
 
 
 def _lang_nav(page: str, current_suffix: str, labels: dict[str, str]) -> str:
@@ -163,14 +188,14 @@ def _render_page(
     styles: str,
     lang_nav: str,
     privacy_url: str,
-    delete_account_url: str,
+    delete_data_url: str,
 ) -> str:
     sections_html: list[str] = []
     for section in page["sections"]:
         body = _render_blocks(section["blocks"])
         for key, value in (
             ("{privacy_url}", privacy_url),
-            ("{delete_account_url}", delete_account_url),
+            ("{delete_data_url}", delete_data_url),
         ):
             body = body.replace(key, value)
         sections_html.append(
@@ -208,28 +233,33 @@ def generate() -> None:
         privacy_url = _privacy_filename(suffix)
         delete_url = _delete_filename(suffix)
         privacy = PRIVACY_PAGES[code]
-        delete_page = DELETE_ACCOUNT_PAGES[code]
+        delete_page = DELETE_DATA_PAGES[code]
 
         privacy_html = _render_page(
             page=privacy,
             styles=PRIVACY_STYLES,
             lang_nav=_lang_nav("privacy", suffix, labels),
             privacy_url=privacy_url,
-            delete_account_url=delete_url,
+            delete_data_url=delete_url,
         )
         delete_html = _render_page(
             page=delete_page,
-            styles=PRIVACY_STYLES + DELETE_ACCOUNT_EXTRA_STYLES,
+            styles=PRIVACY_STYLES + DELETE_DATA_EXTRA_STYLES,
             lang_nav=_lang_nav("delete", suffix, labels),
             privacy_url=privacy_url,
-            delete_account_url=delete_url,
+            delete_data_url=delete_url,
         )
 
         privacy_path = ROOT / privacy_url
         delete_path = ROOT / delete_url
+        legacy_path = ROOT / _legacy_delete_filename(suffix)
         privacy_path.write_text(privacy_html, encoding="utf-8")
         delete_path.write_text(delete_html, encoding="utf-8")
-        print(f"wrote {privacy_path.name}, {delete_path.name}")
+        legacy_path.write_text(
+            _redirect_page(delete_url, delete_page["html_lang"], delete_page["title"]),
+            encoding="utf-8",
+        )
+        print(f"wrote {privacy_path.name}, {delete_path.name}, {legacy_path.name} (redirect)")
 
 
 if __name__ == "__main__":
