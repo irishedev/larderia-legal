@@ -46,7 +46,7 @@ DELETE_DATA_PAGES: dict[str, dict] = {}
 PRIVACY_PAGES["en"] = {
     "html_lang": "en",
     "title": "Larderia Privacy Policy",
-    "updated": "Last updated: November 17, 2026",
+    "updated": "Last updated: December 2, 2026",
     "sections": [
         S(
             "Overview",
@@ -59,7 +59,7 @@ PRIVACY_PAGES["en"] = {
             UL([
                 "<strong>Inventory data</strong> — items, quantities, storage locations, consumption and waste logs, prices, categories, allergens, nutrition preferences, and item photos you add. This stays on your device unless you export a backup file or turn on iCloud backup.",
                 "<strong>Household data</strong> — household name, address (if you provide it), and the people you add to your household on this device.",
-                "<strong>Camera (optional)</strong> — used only to scan barcodes and read nutrition labels. Images are processed on your device.",
+                "<strong>Camera (optional)</strong> — used only to scan barcodes, read nutrition labels, and read store receipts. Images, and receipt PDFs you choose, are processed on your device and are not kept or sent anywhere.",
                 "<strong>Product images</strong> — when you scan a barcode, a product thumbnail from Open Food Facts may be saved on your device with the item. It is included in a backup you export and in your iCloud backup if you turn those on. We do not store it on our servers.",
                 "<strong>Notifications</strong> — reminders are scheduled on your device. We do not use a cloud messaging service.",
                 "<strong>Health data (optional)</strong> — if you turn it on, nutrition from the meals you log is written to Apple Health or Health Connect on your device.",
@@ -159,7 +159,7 @@ DELETE_DATA_PAGES["en"] = {
 PRIVACY_PAGES["de"] = {
     "html_lang": "de",
     "title": "Larderia Datenschutzerklärung",
-    "updated": "Zuletzt aktualisiert: 17. November 2026",
+    "updated": "Zuletzt aktualisiert: 2. Dezember 2026",
     "sections": [
         S(
             "Überblick",
@@ -172,7 +172,7 @@ PRIVACY_PAGES["de"] = {
             UL([
                 "<strong>Vorratsdaten</strong> – Artikel, Mengen, Lagerorte, Verbrauchs- und Abfallprotokolle, Preise, Kategorien, Allergene, Ernährungsvorlieben und Fotos, die du hinzufügst. Sie bleiben auf deinem Gerät, sofern du keine Sicherungsdatei exportierst oder das iCloud-Backup einschaltest.",
                 "<strong>Haushaltsdaten</strong> – Name des Haushalts, Adresse (falls angegeben) und die Personen, die du auf diesem Gerät zu deinem Haushalt hinzufügst.",
-                "<strong>Kamera (optional)</strong> – nur zum Scannen von Barcodes und zum Lesen von Nährwerttabellen. Bilder werden auf deinem Gerät verarbeitet.",
+                "<strong>Kamera (optional)</strong> – nur zum Scannen von Barcodes, zum Lesen von Nährwerttabellen und zum Lesen von Kassenbons. Bilder und Kassenbon-PDFs, die du auswählst, werden auf deinem Gerät verarbeitet und weder gespeichert noch weitergegeben.",
                 "<strong>Produktbilder</strong> – wenn du einen Barcode scannst, kann ein Produktbild von Open Food Facts mit dem Artikel auf deinem Gerät gespeichert werden. Es ist in exportierten Sicherungen und im iCloud-Backup enthalten, wenn du diese nutzt. Wir speichern es nicht auf unseren Servern.",
                 "<strong>Benachrichtigungen</strong> – Erinnerungen werden auf deinem Gerät geplant. Wir nutzen keinen Cloud-Benachrichtigungsdienst.",
                 "<strong>Gesundheitsdaten (optional)</strong> – wenn du es einschaltest, werden die Nährwerte deiner protokollierten Mahlzeiten in Apple Health oder Health Connect auf deinem Gerät geschrieben.",
@@ -272,7 +272,7 @@ DELETE_DATA_PAGES["de"] = {
 PRIVACY_PAGES["es"] = {
     "html_lang": "es",
     "title": "Política de privacidad de Larderia",
-    "updated": "Última actualización: 17 de noviembre de 2026",
+    "updated": "Última actualización: 2 de diciembre de 2026",
     "sections": [
         S(
             "Resumen",
@@ -285,7 +285,7 @@ PRIVACY_PAGES["es"] = {
             UL([
                 "<strong>Datos del inventario</strong>: artículos, cantidades, ubicaciones, registros de consumo y desperdicio, precios, categorías, alérgenos, preferencias de nutrición y las fotos que añadas. Se quedan en tu dispositivo salvo que exportes una copia de seguridad o actives la copia de seguridad en iCloud.",
                 "<strong>Datos del hogar</strong>: nombre del hogar, dirección (si la indicas) y las personas que añades a tu hogar en este dispositivo.",
-                "<strong>Cámara (opcional)</strong>: solo para escanear códigos de barras y leer etiquetas nutricionales. Las imágenes se procesan en tu dispositivo.",
+                "<strong>Cámara (opcional)</strong>: solo para escanear códigos de barras, leer etiquetas nutricionales y leer tickets de compra. Las imágenes y los PDF de tickets que elijas se procesan en tu dispositivo y no se guardan ni se envían a ningún sitio.",
                 "<strong>Imágenes de productos</strong>: al escanear un código de barras, puede guardarse en tu dispositivo una miniatura del producto de Open Food Facts junto al artículo. Se incluye en las copias de seguridad que exportes y en la copia de seguridad en iCloud si las usas. No la guardamos en nuestros servidores.",
                 "<strong>Notificaciones</strong>: los recordatorios se programan en tu dispositivo. No usamos ningún servicio de mensajería en la nube.",
                 "<strong>Datos de salud (opcional)</strong>: si lo activas, la información nutricional de las comidas que registras se escribe en Apple Salud o Health Connect en tu dispositivo.",
@@ -385,7 +385,7 @@ DELETE_DATA_PAGES["es"] = {
 PRIVACY_PAGES["fr"] = {
     "html_lang": "fr",
     "title": "Politique de confidentialité de Larderia",
-    "updated": "Dernière mise à jour : 17 novembre 2026",
+    "updated": "Dernière mise à jour : 2 décembre 2026",
     "sections": [
         S(
             "Présentation",
@@ -398,7 +398,7 @@ PRIVACY_PAGES["fr"] = {
             UL([
                 "<strong>Données d’inventaire</strong> : articles, quantités, emplacements, journaux de consommation et de gaspillage, prix, catégories, allergènes, préférences nutritionnelles et photos que vous ajoutez. Elles restent sur votre appareil, sauf si vous exportez une sauvegarde ou activez la sauvegarde iCloud.",
                 "<strong>Données du foyer</strong> : nom du foyer, adresse (si vous l’indiquez) et les personnes que vous ajoutez à votre foyer sur cet appareil.",
-                "<strong>Appareil photo (facultatif)</strong> : uniquement pour scanner les codes-barres et lire les étiquettes nutritionnelles. Les images sont traitées sur votre appareil.",
+                "<strong>Appareil photo (facultatif)</strong> : uniquement pour scanner les codes-barres, lire les étiquettes nutritionnelles et lire les tickets de caisse. Les images, et les PDF de tickets que vous choisissez, sont traités sur votre appareil et ne sont ni conservés ni envoyés ailleurs.",
                 "<strong>Images de produits</strong> : lorsque vous scannez un code-barres, une vignette du produit provenant d’Open Food Facts peut être enregistrée sur votre appareil avec l’article. Elle est incluse dans les sauvegardes que vous exportez et dans la sauvegarde iCloud si vous les utilisez. Nous ne la stockons pas sur nos serveurs.",
                 "<strong>Notifications</strong> : les rappels sont programmés sur votre appareil. Nous n’utilisons aucun service de messagerie dans le cloud.",
                 "<strong>Données de santé (facultatif)</strong> : si vous l’activez, les valeurs nutritionnelles des repas que vous enregistrez sont écrites dans Apple Santé ou Health Connect sur votre appareil.",
@@ -498,7 +498,7 @@ DELETE_DATA_PAGES["fr"] = {
 PRIVACY_PAGES["ja"] = {
     "html_lang": "ja",
     "title": "Larderia プライバシーポリシー",
-    "updated": "最終更新日：2026年11月17日",
+    "updated": "最終更新日：2026年12月2日",
     "sections": [
         S(
             "概要",
@@ -511,7 +511,7 @@ PRIVACY_PAGES["ja"] = {
             UL([
                 "<strong>在庫データ</strong>：品目、数量、保管場所、消費・廃棄の記録、価格、カテゴリ、アレルゲン、栄養の好み、追加した写真。バックアップファイルを書き出すか iCloud バックアップをオンにしない限り、端末の外には出ません。",
                 "<strong>世帯データ</strong>：世帯名、住所（入力した場合）、この端末で世帯に追加したメンバー。",
-                "<strong>カメラ（任意）</strong>：バーコードの読み取りと栄養成分表示の読み取りにのみ使用します。画像は端末上で処理されます。",
+                "<strong>カメラ（任意）</strong>：バーコードの読み取り、栄養成分表示の読み取り、レシートの読み取りにのみ使用します。画像と、選択したレシートのPDFは端末上で処理され、保存や送信はされません。",
                 "<strong>商品画像</strong>：バーコードを読み取ると、Open Food Facts の商品サムネイルが品目とともに端末に保存されることがあります。書き出したバックアップと、オンにしている場合は iCloud バックアップに含まれます。当社のサーバーには保存しません。",
                 "<strong>通知</strong>：リマインダーは端末上でスケジュールされます。クラウドのメッセージングサービスは使用しません。",
                 "<strong>ヘルスケアデータ（任意）</strong>：オンにすると、記録した食事の栄養情報が端末の Apple ヘルスケアまたは Health Connect に書き込まれます。",
@@ -611,7 +611,7 @@ DELETE_DATA_PAGES["ja"] = {
 PRIVACY_PAGES["ko"] = {
     "html_lang": "ko",
     "title": "Larderia 개인정보처리방침",
-    "updated": "최종 업데이트: 2026년 11월 17일",
+    "updated": "최종 업데이트: 2026년 12월 2일",
     "sections": [
         S(
             "개요",
@@ -624,7 +624,7 @@ PRIVACY_PAGES["ko"] = {
             UL([
                 "<strong>재고 데이터</strong>: 품목, 수량, 보관 위치, 소비 및 폐기 기록, 가격, 카테고리, 알레르기 유발 성분, 영양 선호, 추가한 사진. 백업 파일을 내보내거나 iCloud 백업을 켜지 않는 한 기기 밖으로 나가지 않습니다.",
                 "<strong>가구 데이터</strong>: 가구 이름, 주소(입력한 경우), 이 기기에서 가구에 추가한 사람.",
-                "<strong>카메라(선택)</strong>: 바코드 스캔과 영양 성분표 읽기에만 사용합니다. 이미지는 기기에서 처리됩니다.",
+                "<strong>카메라(선택)</strong>: 바코드 스캔, 영양 성분표 읽기, 영수증 읽기에만 사용합니다. 이미지와 선택한 영수증 PDF는 기기에서 처리되며 저장하거나 어디로도 보내지 않습니다.",
                 "<strong>제품 이미지</strong>: 바코드를 스캔하면 Open Food Facts의 제품 썸네일이 품목과 함께 기기에 저장될 수 있습니다. 내보낸 백업과, 켜 둔 경우 iCloud 백업에 포함됩니다. 당사 서버에는 저장하지 않습니다.",
                 "<strong>알림</strong>: 알림은 기기에서 예약됩니다. 클라우드 메시징 서비스를 사용하지 않습니다.",
                 "<strong>건강 데이터(선택)</strong>: 켜면 기록한 식사의 영양 정보가 기기의 Apple 건강 또는 Health Connect에 기록됩니다.",
@@ -724,7 +724,7 @@ DELETE_DATA_PAGES["ko"] = {
 PRIVACY_PAGES["pt"] = {
     "html_lang": "pt",
     "title": "Política de privacidade do Larderia",
-    "updated": "Última atualização: 17 de novembro de 2026",
+    "updated": "Última atualização: 2 de dezembro de 2026",
     "sections": [
         S(
             "Visão geral",
@@ -737,7 +737,7 @@ PRIVACY_PAGES["pt"] = {
             UL([
                 "<strong>Dados do inventário</strong>: artigos, quantidades, locais de armazenamento, registos de consumo e desperdício, preços, categorias, alergénios, preferências de nutrição e as fotografias que adicionar. Ficam no seu dispositivo, a menos que exporte uma cópia de segurança ou ative a cópia de segurança no iCloud.",
                 "<strong>Dados da casa</strong>: nome da casa, morada (se a indicar) e as pessoas que adiciona à sua casa neste dispositivo.",
-                "<strong>Câmara (opcional)</strong>: apenas para ler códigos de barras e tabelas nutricionais. As imagens são processadas no seu dispositivo.",
+                "<strong>Câmara (opcional)</strong>: apenas para ler códigos de barras, tabelas nutricionais e talões de compra. As imagens, e os PDF de talões que escolher, são processados no seu dispositivo e não são guardados nem enviados para lado nenhum.",
                 "<strong>Imagens de produtos</strong>: ao ler um código de barras, pode ser guardada no dispositivo, com o artigo, uma miniatura do produto do Open Food Facts. Fica incluída nas cópias de segurança que exportar e na cópia de segurança no iCloud, se as usar. Não a guardamos nos nossos servidores.",
                 "<strong>Notificações</strong>: os lembretes são agendados no seu dispositivo. Não usamos nenhum serviço de mensagens na nuvem.",
                 "<strong>Dados de saúde (opcional)</strong>: se ativar, a informação nutricional das refeições que regista é escrita no Apple Saúde ou no Health Connect, no seu dispositivo.",
@@ -837,7 +837,7 @@ DELETE_DATA_PAGES["pt"] = {
 PRIVACY_PAGES["zh"] = {
     "html_lang": "zh-Hans",
     "title": "Larderia 隐私政策",
-    "updated": "最后更新：2026年11月17日",
+    "updated": "最后更新：2026年12月2日",
     "sections": [
         S(
             "概述",
@@ -850,7 +850,7 @@ PRIVACY_PAGES["zh"] = {
             UL([
                 "<strong>库存数据</strong>：物品、数量、存放位置、食用与浪费记录、价格、类别、过敏原、营养偏好，以及你添加的照片。除非你导出备份文件或开启 iCloud 备份，这些数据不会离开你的设备。",
                 "<strong>家庭数据</strong>：家庭名称、地址（如你填写）以及你在此设备上添加到家庭的成员。",
-                "<strong>相机（可选）</strong>：仅用于扫描条形码和读取营养成分表。图像在你的设备上处理。",
+                "<strong>相机（可选）</strong>：仅用于扫描条形码、读取营养成分表和读取购物小票。图像以及你选择的小票 PDF 在你的设备上处理，不会被保存或发送到任何地方。",
                 "<strong>商品图片</strong>：扫描条形码时，可能会把来自 Open Food Facts 的商品缩略图与物品一起保存在你的设备上。它会包含在你导出的备份中，以及（如已开启）iCloud 备份中。我们不会把它存储在我们的服务器上。",
                 "<strong>通知</strong>：提醒在你的设备上安排。我们不使用云端消息推送服务。",
                 "<strong>健康数据（可选）</strong>：开启后，你记录的餐食营养信息会写入设备上的 Apple 健康或 Health Connect。",
@@ -950,7 +950,7 @@ DELETE_DATA_PAGES["zh"] = {
 PRIVACY_PAGES["zh-Hant"] = {
     "html_lang": "zh-Hant",
     "title": "Larderia 隱私權政策",
-    "updated": "最後更新：2026年11月17日",
+    "updated": "最後更新：2026年12月2日",
     "sections": [
         S(
             "概述",
@@ -963,7 +963,7 @@ PRIVACY_PAGES["zh-Hant"] = {
             UL([
                 "<strong>庫存資料</strong>：品項、數量、存放位置、食用與浪費紀錄、價格、類別、過敏原、營養偏好，以及你加入的照片。除非你匯出備份檔案或開啟 iCloud 備份，這些資料不會離開你的裝置。",
                 "<strong>家庭資料</strong>：家庭名稱、地址（如你填寫）以及你在此裝置上加入家庭的成員。",
-                "<strong>相機（選用）</strong>：僅用於掃描條碼和讀取營養標示。影像在你的裝置上處理。",
+                "<strong>相機（選用）</strong>：僅用於掃描條碼、讀取營養標示和讀取購物收據。影像以及你選擇的收據 PDF 在你的裝置上處理，不會被保存或傳送到任何地方。",
                 "<strong>商品圖片</strong>：掃描條碼時，可能會將來自 Open Food Facts 的商品縮圖與品項一起儲存在你的裝置上。它會包含在你匯出的備份中，以及（若已開啟）iCloud 備份中。我們不會將它儲存在我們的伺服器上。",
                 "<strong>通知</strong>：提醒在你的裝置上排定。我們不使用雲端訊息推播服務。",
                 "<strong>健康資料（選用）</strong>：開啟後，你記錄的餐點營養資訊會寫入裝置上的 Apple 健康或 Health Connect。",
